@@ -1,0 +1,5 @@
+tcgdex-sdk
+pandas
+matplotlib
+seaborn
+requests
